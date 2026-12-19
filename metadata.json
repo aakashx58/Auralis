@@ -1,0 +1,6 @@
+{
+  "name": "Auralis",
+  "description": "Auralis is an AI copilot that transforms complex data into clear, actionable insights for modern teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

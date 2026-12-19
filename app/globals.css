@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, serif;
+}
+
+html,
+body {
+  background-color: #ffffff;
+  color: #141614;
+  overflow-x: hidden;
+}
+
+/* Custom subtle range slider styling for Adaptive Reasoning */
+input[type="range"].auralis-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 9999px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].auralis-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #f5fbd2;
+  border: 3px solid #d4ea53;
+  box-shadow: 0 0 0 4px rgba(212, 234, 83, 0.24), 0 2px 8px rgba(0, 0, 0, 0.45);
+  cursor: grab;
+  transition: transform 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].auralis-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type="range"].auralis-slider::-webkit-slider-thumb:active {
+  cursor: grabbing;
+  transform: scale(1.06);
+}
+
+input[type="range"].auralis-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #f5fbd2;
+  border: 3px solid #d4ea53;
+  box-shadow: 0 0 0 4px rgba(212, 234, 83, 0.24), 0 2px 8px rgba(0, 0, 0, 0.45);
+  cursor: grab;
+  transition: transform 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].auralis-slider:focus-visible {
+  box-shadow: 0 0 0 3px rgba(212, 234, 83, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
