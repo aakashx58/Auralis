@@ -4,6 +4,8 @@ A modern editorial landing page built with **Next.js 15 (App Router)**, **React 
 
 Auralis pairs crisp geometric sans typography (**Plus Jakarta Sans**) with italic serif accents (**Cormorant Garamond**), atmospheric photography, frosted glass surfaces, and tactile micro-interactions.
 
+<img width="2608" height="1496" alt="Macbook-Air-localhost (6)" src="https://github.com/user-attachments/assets/ae89c888-6066-4ed2-b7a4-57b6cbe44f1e" />
+
 ## Features
 
 - **Full-Bleed Twilight Hero**: Fixed 3-zone top navigation bar transitioning to frosted glass on scroll, responsive mobile menu drawer, mixed sans/serif headline, and smooth section navigation.
